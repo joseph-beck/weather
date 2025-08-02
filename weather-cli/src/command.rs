@@ -70,4 +70,5 @@ pub fn cli() -> Command {
         .arg(city_option.clone())
         .arg(post_code_option.clone()),
     )
+    .subcommand(Command::new("tui").about("Run the TUI interface."))
 }

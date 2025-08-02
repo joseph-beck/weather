@@ -8,6 +8,7 @@ use weather_core::{
 };
 
 use crate::validate::validate_days;
+use weather_tui::tui;
 
 pub async fn handle_alerts(days: i32) -> Result<(), Error> {
   println!("Weather alerts");
@@ -95,4 +96,10 @@ pub async fn handle_forecast(days: i32) -> Result<(), Error> {
       message: err.to_string(),
     }),
   }
+}
+
+pub fn handle_tui() -> Result<(), Error> {
+  tui::tui().map_err(|e| Error::Error {
+    message: e.to_string(),
+  })
 }

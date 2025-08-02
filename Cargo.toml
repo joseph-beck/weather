@@ -1,5 +1,5 @@
 [workspace]
-members = ["weather-cli", "weather-core"]
+members = ["weather-cli", "weather-core", "weather-tui"]
 resolver = "1"
 
 [workspace.dependencies]

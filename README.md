@@ -3,6 +3,7 @@
 ![GitHub Actions Workflow Status](https://img.shields.io/github/actions/workflow/status/joseph-beck/weather/checks?style=plastic)
 ![GitHub Release](https://img.shields.io/github/v/release/joseph-beck/weather?style=plastic)
 ![GitHub License](https://img.shields.io/github/license/joseph-beck/weather?style=plastic)
+[![Built With Ratatui](https://ratatui.rs/built-with-ratatui/badge.svg)](https://ratatui.rs/)
 
 ## about
 

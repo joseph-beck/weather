@@ -27,6 +27,10 @@ pub async fn run() -> Result<(), Error> {
         Err(err) => Err(err),
       }
     }
+    Some(("tui", _)) => match crate::handler::handle_tui() {
+      Ok(_) => Ok(()),
+      Err(err) => Err(err),
+    },
     _ => unreachable!(),
   }
 }
