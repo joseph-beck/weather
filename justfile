@@ -18,3 +18,6 @@ clean:
 
 update:
     cargo update
+
+install:
+    cargo build --release && sudo cp target/release/weather-cli /usr/local/bin/weather

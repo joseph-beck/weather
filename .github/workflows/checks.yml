@@ -1,4 +1,4 @@
-name: Rust
+name: Checks
 
 on:
   push:
@@ -16,11 +16,15 @@ jobs:
 
     steps:
     - uses: actions/checkout@v4
+
     - name: Just
       run: cargo install just
+
     - name: Just build
       run: just build --verbose
+
     - name: Just test
       run: just test --verbose
+
     - name: Just fmt
       run: just check --verbose
