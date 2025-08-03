@@ -99,7 +99,8 @@ pub async fn handle_forecast(days: i32) -> Result<(), Error> {
 }
 
 pub fn handle_tui() -> Result<(), Error> {
-  tui::tui().map_err(|e| Error::Error {
+  let mut app = tui::App::new();
+  app.run().map_err(|e| Error::Error {
     message: e.to_string(),
   })
 }
